@@ -1,0 +1,8 @@
+{
+  "name": "Dr. Doodle",
+  "description": "An advanced multimodal health assistant powered by Gemini. Captures audio, images, and text to provide simplified, actionable medical plans.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
